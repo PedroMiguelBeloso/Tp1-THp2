@@ -1,0 +1,12 @@
+{
+  "name": "01-tp-manejo-de-archivos",
+  "version": "1.0.0",
+  "description": "TP Manejo de Archivos Sync",
+  "main": "funciones.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [],
+  "author": "Beloso Berdun Pedro Miguel THP 2 Curso C",
+  "license": "ISC"
+}
