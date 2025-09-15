@@ -1,7 +1,7 @@
 console.log("----------------------");
-console.log("Trabajo Practico THP 2 Manejo De Archivos Sync");
+console.log("Trabajo Practico TP 2 Manejo De Archivos Sync");
 console.log("Alumno: Beloso Berdun Pedro Miguel");
-console.log("Materia: THP 2");
+console.log("Materia: TP 2");
 console.log("Docente: Daniel Sanchez");
 console.log("Curso: C");
 console.log("Fecha de entrega: 17/09/2025");
